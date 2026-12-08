@@ -1,0 +1,22 @@
+{
+  "name": "@dorukpack/packaging-calculator",
+  "version": "1.0.0",
+  "description": "Open-source engineering formulas for Stick Pack, Sachet, and VFFS packaging line throughput (OEE) and BOPP/PET-PE/Alu-PE film consumption.",
+  "main": "index.js",
+  "license": "MIT",
+  "homepage": "https://www.dorukpack.com/en/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dorukpack/packaging-calculator.git"
+  },
+  "keywords": [
+    "packaging",
+    "stick-pack",
+    "vffs",
+    "sachet",
+    "oee",
+    "film-consumption",
+    "dorukpack"
+  ],
+  "author": "Dorukpack Manufacturing <info@dorukpack.com>"
+}
